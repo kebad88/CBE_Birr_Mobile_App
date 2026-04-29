@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="utf-8"?>
+<AbsoluteLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".MainActivity">
+
+
+    <Button
+        android:id="@+id/btnadd"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_x="57dp"
+        android:layout_y="342dp"
+        android:text="Add"
+        app:icon="@drawable/outline_add_24" />
+
+    <Button
+        android:id="@+id/btnselect"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_x="165dp"
+        android:layout_y="346dp"
+        android:text="View" />
+
+    <Button
+        android:id="@+id/btndelete"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_x="287dp"
+        android:layout_y="348dp"
+        android:text="Delete"
+        app:icon="@android:drawable/btn_dialog" />
+
+    <Button
+        android:id="@+id/btnupdate"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_x="59dp"
+        android:layout_y="410dp"
+        android:text="Update" />
+
+    <Button
+        android:id="@+id/btnsearch"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_x="169dp"
+        android:layout_y="410dp"
+        android:text="Search by ID" />
+
+    <EditText
+        android:id="@+id/id"
+        android:layout_width="327dp"
+        android:layout_height="wrap_content"
+        android:layout_x="57dp"
+        android:layout_y="39dp"
+        android:ems="10"
+        android:hint="Please Enter the student ID"
+        android:inputType="text" />
+
+    <EditText
+        android:id="@+id/fname"
+        android:layout_width="325dp"
+        android:layout_height="wrap_content"
+        android:layout_x="61dp"
+        android:layout_y="115dp"
+        android:ems="10"
+        android:hint="Please Enter the first name"
+        android:inputType="text" />
+
+    <EditText
+        android:id="@+id/lname"
+        android:layout_width="327dp"
+        android:layout_height="wrap_content"
+        android:layout_x="57dp"
+        android:layout_y="189dp"
+        android:ems="10"
+        android:hint="Please Enter the last name"
+        android:inputType="text" />
+
+    <EditText
+        android:id="@+id/mark"
+        android:layout_width="319dp"
+        android:layout_height="wrap_content"
+        android:layout_x="59dp"
+        android:layout_y="269dp"
+        android:ems="10"
+        android:hint="Please Enter the mark"
+        android:inputType="number|numberDecimal|numberSigned" />
+</AbsoluteLayout>

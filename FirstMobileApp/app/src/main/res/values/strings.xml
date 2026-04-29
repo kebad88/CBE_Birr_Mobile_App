@@ -1,0 +1,33 @@
+<resources>
+    <string name="app_name">First Mobile App</string>
+    <string name="login_title">Login</string>
+    <string name="username_hint">Username</string>
+    <string name="password_hint">Password</string>
+    <string name="login_button">Login</string>
+    <string name="register_prompt">Don\'t have an account? Register</string>
+    <string name="register_title">Register</string>
+    <string name="email_hint">Email</string>
+    <string name="register_button">Register</string>
+    <string name="login_prompt">Already have an account? Login</string>
+    <string name="menu_title">Navigation Menu</string>
+    <string name="menu_home">Home</string>
+    <string name="menu_about">About</string>
+    <string name="menu_contact">Contact us</string>
+    <string name="menu_service">My Service</string>
+    <string name="menu_logout">Logout</string>
+    <string name="welcome_home">Welcome Home</string>
+    <string name="about_developer">About Developer</string>
+    <string name="developer_name">Developer Name: Kebad Nigussie</string>
+    <string name="developer_desc">Passionate Android Developer</string>
+    <string name="contact_us">Contact Us</string>
+    <string name="message_hint">Message</string>
+    <string name="send_message">Send Message</string>
+    <string name="contact_email">Email: support@example.com</string>
+    <string name="our_services">Our Services</string>
+    <string name="video_showcase">Video Showcase:</string>
+    <string name="audio_sample">Audio Sample:</string>
+    <string name="play_audio">Play Audio</string>
+    <string name="stop_audio">Stop Audio</string>
+    <string name="navigation_drawer_open">Open navigation drawer</string>
+    <string name="navigation_drawer_close">Close navigation drawer</string>
+</resources>
